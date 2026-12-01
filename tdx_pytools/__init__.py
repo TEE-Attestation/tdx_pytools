@@ -90,7 +90,7 @@ from .verify import (
     verify_td_attributes,
 )
 
-__version__ = "0.1.2"
+__version__ = "1.0.0"
 __author__ = "Isaac Matthews"
 
 __all__ = [
